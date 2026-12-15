@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/arnauluengo/Skipjack/main/docs/screenshots/hero.png" alt="Skipjack — YouTube with the lights off" width="100%">
+<img src="https://raw.githubusercontent.com/arnauluengo/arnauluengo/main/assets/header.png" alt="Arnau — apps gratis, sin anuncios" width="100%">
 
 </div>
 
-Construyo software para Android y web. Me importan el detalle, la velocidad y que las cosas funcionen sin ruido.
+Hola, soy Arnau. Hago apps para disfrutar de los servicios de siempre gratis y sin anuncios.
+
+Estudiante y desarrollador.
 
 ### Proyecto
 
@@ -16,9 +18,14 @@ Construyo software para Android y web. Me importan el detalle, la velocidad y qu
 
 **[Skipjack](https://github.com/arnauluengo/Skipjack)** — reproductor de YouTube para Android, sin anuncios ni analítica.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7BFF96?style=flat&labelColor=0B190D&logo=kotlin&logoColor=7BFF96)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-7BFF96?style=flat&labelColor=0B190D)
-![Media3](https://img.shields.io/badge/Media3-7BFF96?style=flat&labelColor=0B190D)
-![GPL-3.0](https://img.shields.io/badge/Licencia-GPL--3.0-7BFF96?style=flat&labelColor=0B190D)
+[Web](https://arnauluengo.github.io/Skipjack/) · [GPL-3.0](https://github.com/arnauluengo/Skipjack/blob/main/LICENSE) · [Issues](https://github.com/arnauluengo/Skipjack/issues)
 
-¿Algo que decir? [Abre un issue](https://github.com/arnauluengo/Skipjack/issues).
+### En números
+
+[![Estadísticas](https://github-readme-stats.vercel.app/api?username=arnauluengo&show_icons=true&bg_color=0B1424&title_color=2F81F7&icon_color=2F81F7&text_color=C9D4E2&border_color=1F3557)](https://github.com/arnauluengo)
+[![Seguidores](https://img.shields.io/github/followers/arnauluengo?label=Seguidores&color=2F81F7&labelColor=0B1424&style=flat)](https://github.com/arnauluengo)
+![Visitas](https://komarev.com/ghpvc/?username=arnauluengo&label=Visitas&color=2F81F7&labelColor=0B1424&style=flat)
+
+### Contacto
+
+[arnauluengo5@gmail.com](mailto:arnauluengo5@gmail.com) · [X](https://x.com/arnauluengo) · [Reddit](https://www.reddit.com/user/arnauluengo/)
